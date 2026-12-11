@@ -64,3 +64,4 @@ urllib3
 Werkzeug
 wsproto
 yarl
+curl_cffi
